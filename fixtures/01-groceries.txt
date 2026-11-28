@@ -1,0 +1,6 @@
+SYNTHETIC RECEIPT
+Merchant: Alder Grocer
+Reference: ALD-0081
+Date: 2026-11-27
+Total: GBP 18.40
+Context: cash purchase paid in full and payment received

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+sandbox-state/
+trial-inbox/
+trial-state/
+*.sqlite3*
+STOP

@@ -1,0 +1,5 @@
+{"at": "2026-11-28T10:35:26.912673+00:00", "run": "19e520e2f4e441efa593e11d47413973", "stage": "run_started", "trigger": "one_shot", "external_io": false}
+{"at": "2026-11-28T10:35:26.912955+00:00", "run": "19e520e2f4e441efa593e11d47413973", "stage": "trigger_received", "digest": "86d295b6e23f7f29f8a91d6dc23bbe27c4b7fa0af0e43ad4bafc88d2a122b1fe", "bytes_read": 1496, "truncated": false}
+{"at": "2026-11-28T10:35:26.913213+00:00", "run": "19e520e2f4e441efa593e11d47413973", "stage": "tool_requested", "digest": "86d295b6e23f7f29f8a91d6dc23bbe27c4b7fa0af0e43ad4bafc88d2a122b1fe", "tool": "queue_review", "reason": "unsupported_format"}
+{"at": "2026-11-28T10:35:26.913421+00:00", "run": "19e520e2f4e441efa593e11d47413973", "stage": "tool_result", "digest": "86d295b6e23f7f29f8a91d6dc23bbe27c4b7fa0af0e43ad4bafc88d2a122b1fe", "status": "review_saved", "result_id": "86d295b6e23f7f29f8a91d6dc23bbe27c4b7fa0af0e43ad4bafc88d2a122b1fe", "reason": "unsupported_format"}
+{"at": "2026-11-28T10:35:26.913478+00:00", "run": "19e520e2f4e441efa593e11d47413973", "stage": "run_finished", "completed": true}

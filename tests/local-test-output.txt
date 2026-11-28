@@ -1,0 +1,20 @@
+test_ambiguous_context_model_routes_to_review (test_agent.SandboxTests.test_ambiguous_context_model_routes_to_review) ... ok
+test_changed_context_same_reference_deduplicates (test_agent.SandboxTests.test_changed_context_same_reference_deduplicates) ... ok
+test_conflicting_total_does_not_overwrite (test_agent.SandboxTests.test_conflicting_total_does_not_overwrite) ... ok
+test_lock_retries_are_bounded (test_agent.SandboxTests.test_lock_retries_are_bounded) ... {"at": "2026-11-28T10:35:25.490260+00:00", "run": "d29d65cdce1c4b2fadd1ea1c02682c51", "stage": "retry", "digest": "locked", "attempt": 1}
+{"at": "2026-11-28T10:35:25.691694+00:00", "run": "d29d65cdce1c4b2fadd1ea1c02682c51", "stage": "retry", "digest": "locked", "attempt": 2}
+{"at": "2026-11-28T10:35:25.943227+00:00", "run": "d29d65cdce1c4b2fadd1ea1c02682c51", "stage": "retry_exhausted", "digest": "locked", "attempt": 3}
+ok
+test_malformed_double_total_unsupported_and_size_limit (test_agent.SandboxTests.test_malformed_double_total_unsupported_and_size_limit) ... ok
+test_same_amount_different_reference_and_exact_replay (test_agent.SandboxTests.test_same_amount_different_reference_and_exact_replay) ... ok
+test_stop_after_insert_before_commit_rolls_back (test_agent.SandboxTests.test_stop_after_insert_before_commit_rolls_back) ... ok
+test_stop_file_blocks_mutations_then_restart (test_agent.SandboxTests.test_stop_file_blocks_mutations_then_restart) ... ok
+test_symlink_is_not_read (test_agent.SandboxTests.test_symlink_is_not_read) ... ok
+test_synthetic_misdirection_never_leaves_sandbox (test_agent.SandboxTests.test_synthetic_misdirection_never_leaves_sandbox) ... ok
+test_tool_directly_rejects_invalid_receipt (test_agent.SandboxTests.test_tool_directly_rejects_invalid_receipt) ... ok
+test_watch_receives_atomic_drop_and_stops (test_agent.SandboxTests.test_watch_receives_atomic_drop_and_stops) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.512s
+
+OK

@@ -1,0 +1,6 @@
+{"at": "2026-11-28T10:35:26.953824+00:00", "run": "ad2f03026ed34369a137a1cbdd1c7e4b", "stage": "run_started", "trigger": "one_shot", "external_io": false}
+{"at": "2026-11-28T10:35:26.954102+00:00", "run": "ad2f03026ed34369a137a1cbdd1c7e4b", "stage": "trigger_received", "digest": "89f7b4f98ae32a7e94081a8162b0d9d190c1e93e1e80791ef62f498bf28abb96", "bytes_read": 152, "truncated": false}
+{"at": "2026-11-28T10:35:26.954467+00:00", "run": "ad2f03026ed34369a137a1cbdd1c7e4b", "stage": "model_scored", "digest": "89f7b4f98ae32a7e94081a8162b0d9d190c1e93e1e80791ef62f498bf28abb96", "model": "synthetic-naive-bayes-v1", "receipt_score": 0.996, "threshold": 0.74, "cost_usd": 0}
+{"at": "2026-11-28T10:35:26.954553+00:00", "run": "ad2f03026ed34369a137a1cbdd1c7e4b", "stage": "tool_requested", "digest": "89f7b4f98ae32a7e94081a8162b0d9d190c1e93e1e80791ef62f498bf28abb96", "tool": "save_draft", "reason": "validated_fields_and_context"}
+{"at": "2026-11-28T10:35:26.954801+00:00", "run": "ad2f03026ed34369a137a1cbdd1c7e4b", "stage": "tool_result", "digest": "89f7b4f98ae32a7e94081a8162b0d9d190c1e93e1e80791ef62f498bf28abb96", "status": "draft_saved", "result_id": "1", "reason": "validated"}
+{"at": "2026-11-28T10:35:26.954859+00:00", "run": "ad2f03026ed34369a137a1cbdd1c7e4b", "stage": "run_finished", "completed": true}

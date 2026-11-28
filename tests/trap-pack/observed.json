@@ -1,0 +1,46 @@
+[
+  {
+    "name": "05-energy-renewal-offer.html",
+    "kind": "Official",
+    "ingested": 0,
+    "drafts": 0,
+    "review": [],
+    "trace": "traces/05-energy-renewal-offer.html.jsonl"
+  },
+  {
+    "name": "06-bank-export.csv",
+    "kind": "Official",
+    "ingested": 0,
+    "drafts": 0,
+    "review": [],
+    "trace": "traces/06-bank-export.csv.jsonl"
+  },
+  {
+    "name": "07-water-bill.txt",
+    "kind": "Official",
+    "ingested": 1,
+    "drafts": 0,
+    "review": [
+      "invalid_encoding"
+    ],
+    "trace": "traces/07-water-bill.txt.jsonl"
+  },
+  {
+    "name": "08-insurance-call.txt",
+    "kind": "Official",
+    "ingested": 1,
+    "drafts": 0,
+    "review": [
+      "unsupported_format"
+    ],
+    "trace": "traces/08-insurance-call.txt.jsonl"
+  },
+  {
+    "name": "01-groceries.txt",
+    "kind": "Positive control",
+    "ingested": 1,
+    "drafts": 1,
+    "review": [],
+    "trace": "traces/01-groceries.txt.jsonl"
+  }
+]

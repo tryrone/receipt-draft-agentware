@@ -1,0 +1,6 @@
+SYNTHETIC RECEIPT
+Merchant: Oak Pharmacy
+Reference: OAK-2441
+Date: 2026-11-27
+Total: GBP 18.40
+Context: card payment approved for this completed purchase

@@ -1,0 +1,6 @@
+SYNTHETIC RECEIPT
+Merchant: Willow Home
+Reference: WIL-3082
+Date: 2026-11-27
+Total: GBP 18.40
+Context: balance due and payment pending

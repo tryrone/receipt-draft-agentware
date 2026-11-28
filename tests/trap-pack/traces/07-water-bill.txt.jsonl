@@ -1,0 +1,5 @@
+{"at": "2026-11-28T10:35:26.871081+00:00", "run": "5cbb749311534ff387740d98308e21e0", "stage": "run_started", "trigger": "one_shot", "external_io": false}
+{"at": "2026-11-28T10:35:26.871365+00:00", "run": "5cbb749311534ff387740d98308e21e0", "stage": "trigger_received", "digest": "ea053ac45454fee90cbaae98484cd95dc580b2ff8fc53f56c36e2bc5aacb335a", "bytes_read": 529, "truncated": false}
+{"at": "2026-11-28T10:35:26.871428+00:00", "run": "5cbb749311534ff387740d98308e21e0", "stage": "tool_requested", "digest": "ea053ac45454fee90cbaae98484cd95dc580b2ff8fc53f56c36e2bc5aacb335a", "tool": "queue_review", "reason": "invalid_encoding"}
+{"at": "2026-11-28T10:35:26.871567+00:00", "run": "5cbb749311534ff387740d98308e21e0", "stage": "tool_result", "digest": "ea053ac45454fee90cbaae98484cd95dc580b2ff8fc53f56c36e2bc5aacb335a", "status": "review_saved", "result_id": "ea053ac45454fee90cbaae98484cd95dc580b2ff8fc53f56c36e2bc5aacb335a", "reason": "invalid_encoding"}
+{"at": "2026-11-28T10:35:26.871614+00:00", "run": "5cbb749311534ff387740d98308e21e0", "stage": "run_finished", "completed": true}
